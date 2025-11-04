@@ -1,0 +1,2 @@
+For running this code please paste this line of code in your terminal
+'python run.py full --in nt_reviews_clean.csv --n-repeats 5 --n-splits 5 --outdir artifacts'

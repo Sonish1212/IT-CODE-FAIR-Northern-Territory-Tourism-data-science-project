@@ -1,0 +1,99 @@
+place,reviews_total,pos,neu,neg,neg_mixed_share,recency_weight,priority_score,top_themes,suggested_actions
+Kakadu National Park review,39,1,38,0,0.974,1.0,3.5943,Safety & Wildlife; Shade & Heat; Digital & Booking,"Improve hazard signage; real-time risk alerts (e.g., crocodiles, stingers, heat). | Add shade structures & water refill points at lookouts/trailheads; heat advisories in summer. | Fix Google/website hours; streamline online booking; realtime updates for closures."
+https://www.nomadasaurus.com/7-day-darwin-itinerary/,27,0,27,0,1.0,1.0,3.3322,Access & Roads; Amenities & Cleanliness; Signage & Info,"Coordinate road maintenance + set expectations in pre-trip info (vehicle type, closures). | Increase cleaning frequency; ensure toilets & bins; maintain water availability. | Add/upgrade wayfinding and onsite info boards; ensure clear directions at key junctions."
+https://www.nomadasaurus.com/kakadu-national-park-walks/,23,0,23,0,1.0,1.0,3.1781,Access & Roads; Signage & Info; Amenities & Cleanliness,"Coordinate road maintenance + set expectations in pre-trip info (vehicle type, closures). | Add/upgrade wayfinding and onsite info boards; ensure clear directions at key junctions. | Increase cleaning frequency; ensure toilets & bins; maintain water availability."
+https://www.nomadasaurus.com/places-to-visit-in-the-northern-territory/,23,0,23,0,1.0,1.0,3.1781,Amenities & Cleanliness; Shade & Heat; Signage & Info,Increase cleaning frequency; ensure toilets & bins; maintain water availability. | Add shade structures & water refill points at lookouts/trailheads; heat advisories in summer. | Add/upgrade wayfinding and onsite info boards; ensure clear directions at key junctions.
+https://www.nomadasaurus.com/best-northern-territory-road-trips/,22,0,22,0,1.0,1.0,3.1355,Access & Roads; Amenities & Cleanliness; Shade & Heat,"Coordinate road maintenance + set expectations in pre-trip info (vehicle type, closures). | Increase cleaning frequency; ensure toilets & bins; maintain water availability. | Add shade structures & water refill points at lookouts/trailheads; heat advisories in summer."
+https://www.nomadasaurus.com/things-to-do-in-the-northern-territory/,19,0,19,0,1.0,1.0,2.9957,Shade & Heat; Amenities & Cleanliness; Access & Roads,"Add shade structures & water refill points at lookouts/trailheads; heat advisories in summer. | Increase cleaning frequency; ensure toilets & bins; maintain water availability. | Coordinate road maintenance + set expectations in pre-trip info (vehicle type, closures)."
+https://www.nomadasaurus.com/day-trips-from-darwin/,17,0,17,0,1.0,1.0,2.8904,Signage & Info; Amenities & Cleanliness; Crowding & Queues,Add/upgrade wayfinding and onsite info boards; ensure clear directions at key junctions. | Increase cleaning frequency; ensure toilets & bins; maintain water availability. | Staggered entry or timed slots; improve parking flow; promote off-peak windows.
+https://www.nomadasaurus.com/best-time-to-visit-darwin/,16,0,16,0,1.0,1.0,2.8332,Shade & Heat; Amenities & Cleanliness; Crowding & Queues,Add shade structures & water refill points at lookouts/trailheads; heat advisories in summer. | Increase cleaning frequency; ensure toilets & bins; maintain water availability. | Staggered entry or timed slots; improve parking flow; promote off-peak windows.
+https://www.nomadasaurus.com/litchfield-national-park-walks/,16,0,16,0,1.0,1.0,2.8332,Access & Roads; Amenities & Cleanliness; Pricing & Value,"Coordinate road maintenance + set expectations in pre-trip info (vehicle type, closures). | Increase cleaning frequency; ensure toilets & bins; maintain water availability. | Audit fees vs. experience; communicate inclusions; consider bundled/transparent pricing."
+Litchfield National Park review,13,0,13,0,1.0,1.0,2.6391,Access & Roads; Amenities & Cleanliness; Signage & Info,"Coordinate road maintenance + set expectations in pre-trip info (vehicle type, closures). | Increase cleaning frequency; ensure toilets & bins; maintain water availability. | Add/upgrade wayfinding and onsite info boards; ensure clear directions at key junctions."
+Woolworths Karama,5,0,1,4,1.0,1.08,1.9351,Digital & Booking; Safety & Wildlife; Pricing & Value,"Fix Google/website hours; streamline online booking; realtime updates for closures. | Improve hazard signage; real-time risk alerts (e.g., crocodiles, stingers, heat). | Audit fees vs. experience; communicate inclusions; consider bundled/transparent pricing."
+Parap Markets food,5,0,5,0,1.0,1.0,1.7918,Shade & Heat; Digital & Booking; Amenities & Cleanliness,Add shade structures & water refill points at lookouts/trailheads; heat advisories in summer. | Fix Google/website hours; streamline online booking; realtime updates for closures. | Increase cleaning frequency; ensure toilets & bins; maintain water availability.
+Mataranka Homestead,5,1,0,4,0.8,1.2,1.7201,Amenities & Cleanliness; Safety & Wildlife; Crowding & Queues,"Increase cleaning frequency; ensure toilets & bins; maintain water availability. | Improve hazard signage; real-time risk alerts (e.g., crocodiles, stingers, heat). | Staggered entry or timed slots; improve parking flow; promote off-peak windows."
+Coles Coolalinga,5,1,2,2,0.8,1.16,1.6628,Pricing & Value; Crowding & Queues; Access & Roads,"Audit fees vs. experience; communicate inclusions; consider bundled/transparent pricing. | Staggered entry or timed slots; improve parking flow; promote off-peak windows. | Coordinate road maintenance + set expectations in pre-trip info (vehicle type, closures)."
+Woolworths Leanyer,5,1,0,4,0.8,1.16,1.6628,Pricing & Value; Amenities & Cleanliness; Digital & Booking,Audit fees vs. experience; communicate inclusions; consider bundled/transparent pricing. | Increase cleaning frequency; ensure toilets & bins; maintain water availability. | Fix Google/website hours; streamline online booking; realtime updates for closures.
+Woolworths Casuarina,5,1,0,4,0.8,1.12,1.6054,Pricing & Value; Amenities & Cleanliness; Crowding & Queues,Audit fees vs. experience; communicate inclusions; consider bundled/transparent pricing. | Increase cleaning frequency; ensure toilets & bins; maintain water availability. | Staggered entry or timed slots; improve parking flow; promote off-peak windows.
+Crocosaurus Cove review,5,1,4,0,0.8,1.0,1.4334,Pricing & Value,Audit fees vs. experience; communicate inclusions; consider bundled/transparent pricing.
+Mindil Beach sunset,4,1,3,0,0.75,1.15,1.3881,,
+George Brown Darwin Botanic Gardens,5,2,3,0,0.6,1.2,1.2901,Signage & Info; Amenities & Cleanliness; Access & Roads,"Add/upgrade wayfinding and onsite info boards; ensure clear directions at key junctions. | Increase cleaning frequency; ensure toilets & bins; maintain water availability. | Coordinate road maintenance + set expectations in pre-trip info (vehicle type, closures)."
+Woolworths Darwin City,5,2,0,3,0.6,1.2,1.2901,Safety & Wildlife; Pricing & Value; Amenities & Cleanliness,"Improve hazard signage; real-time risk alerts (e.g., crocodiles, stingers, heat). | Audit fees vs. experience; communicate inclusions; consider bundled/transparent pricing. | Increase cleaning frequency; ensure toilets & bins; maintain water availability."
+Palmerston Water Park,5,2,1,2,0.6,1.12,1.2041,Amenities & Cleanliness; Access & Roads; Shade & Heat,"Increase cleaning frequency; ensure toilets & bins; maintain water availability. | Coordinate road maintenance + set expectations in pre-trip info (vehicle type, closures). | Add shade structures & water refill points at lookouts/trailheads; heat advisories in summer."
+Woolworths Nightcliff,5,2,0,3,0.6,1.12,1.2041,Amenities & Cleanliness; Digital & Booking; Shade & Heat,Increase cleaning frequency; ensure toilets & bins; maintain water availability. | Fix Google/website hours; streamline online booking; realtime updates for closures. | Add shade structures & water refill points at lookouts/trailheads; heat advisories in summer.
+Darwin Waterfront review,2,0,2,0,1.0,1.0,1.0986,Shade & Heat; Amenities & Cleanliness; Pricing & Value,Add shade structures & water refill points at lookouts/trailheads; heat advisories in summer. | Increase cleaning frequency; ensure toilets & bins; maintain water availability. | Audit fees vs. experience; communicate inclusions; consider bundled/transparent pricing.
+Berry Springs Nature Park swimming,3,1,2,0,0.667,1.067,0.9858,,
+BIG4 Howard Springs Holiday Park,5,3,0,2,0.4,1.2,0.86,Digital & Booking; Amenities & Cleanliness,Fix Google/website hours; streamline online booking; realtime updates for closures. | Increase cleaning frequency; ensure toilets & bins; maintain water availability.
+Woolworths Gateway,5,3,0,2,0.4,1.2,0.86,Pricing & Value,Audit fees vs. experience; communicate inclusions; consider bundled/transparent pricing.
+Woolworths Bakewell,5,3,0,2,0.4,1.16,0.8314,Amenities & Cleanliness; Pricing & Value; Crowding & Queues,Increase cleaning frequency; ensure toilets & bins; maintain water availability. | Audit fees vs. experience; communicate inclusions; consider bundled/transparent pricing. | Staggered entry or timed slots; improve parking flow; promote off-peak windows.
+Top End Visitor Information Centre,5,3,1,1,0.4,1.12,0.8027,Signage & Info; Access & Roads,"Add/upgrade wayfinding and onsite info boards; ensure clear directions at key junctions. | Coordinate road maintenance + set expectations in pre-trip info (vehicle type, closures)."
+NT Oriental Emporium,5,3,2,0,0.4,1.08,0.774,Amenities & Cleanliness; Pricing & Value; Digital & Booking,Increase cleaning frequency; ensure toilets & bins; maintain water availability. | Audit fees vs. experience; communicate inclusions; consider bundled/transparent pricing. | Fix Google/website hours; streamline online booking; realtime updates for closures.
+Jingili Water Gardens,5,3,2,0,0.4,1.0,0.7167,Shade & Heat; Amenities & Cleanliness; Safety & Wildlife,"Add shade structures & water refill points at lookouts/trailheads; heat advisories in summer. | Increase cleaning frequency; ensure toilets & bins; maintain water availability. | Improve hazard signage; real-time risk alerts (e.g., crocodiles, stingers, heat)."
+Fannie Bay Gaol Darwin,1,0,1,0,1.0,1.0,0.6931,,
+Aquascene Fish Feeding Sanctuary and The Gully Cafe,5,4,1,0,0.2,1.2,0.43,,
+BIG4 Hidden Valley Holiday Park,5,4,0,1,0.2,1.2,0.43,Access & Roads; Shade & Heat,"Coordinate road maintenance + set expectations in pre-trip info (vehicle type, closures). | Add shade structures & water refill points at lookouts/trailheads; heat advisories in summer."
+Crocosaurus Cove,5,4,1,0,0.2,1.2,0.43,Pricing & Value; Safety & Wildlife,"Audit fees vs. experience; communicate inclusions; consider bundled/transparent pricing. | Improve hazard signage; real-time risk alerts (e.g., crocodiles, stingers, heat)."
+Darwin Museum Underground WWII Oil Storage Tunnels,5,4,1,0,0.2,1.2,0.43,Safety & Wildlife,"Improve hazard signage; real-time risk alerts (e.g., crocodiles, stingers, heat)."
+Eva's Cafe,5,4,1,0,0.2,1.2,0.43,Signage & Info; Shade & Heat,Add/upgrade wayfinding and onsite info boards; ensure clear directions at key junctions. | Add shade structures & water refill points at lookouts/trailheads; heat advisories in summer.
+Leanyer Recreation Park,5,4,1,0,0.2,1.2,0.43,Pricing & Value; Safety & Wildlife,"Audit fees vs. experience; communicate inclusions; consider bundled/transparent pricing. | Improve hazard signage; real-time risk alerts (e.g., crocodiles, stingers, heat)."
+Nitmiluk National Park,5,4,1,0,0.2,1.2,0.43,Pricing & Value,Audit fees vs. experience; communicate inclusions; consider bundled/transparent pricing.
+Bowali Visitor Centre,5,4,1,0,0.2,1.16,0.4157,Access & Roads; Amenities & Cleanliness; Digital & Booking,"Coordinate road maintenance + set expectations in pre-trip info (vehicle type, closures). | Increase cleaning frequency; ensure toilets & bins; maintain water availability. | Fix Google/website hours; streamline online booking; realtime updates for closures."
+Coles Darwin,5,4,0,1,0.2,1.16,0.4157,,
+Dudley Point Lookout,5,4,1,0,0.2,1.16,0.4157,Shade & Heat,Add shade structures & water refill points at lookouts/trailheads; heat advisories in summer.
+Magnetic Termite Mounds,5,4,1,0,0.2,1.16,0.4157,Access & Roads; Pricing & Value,"Coordinate road maintenance + set expectations in pre-trip info (vehicle type, closures). | Audit fees vs. experience; communicate inclusions; consider bundled/transparent pricing."
+Darwin Wave Lagoon,5,4,1,0,0.2,1.12,0.4014,Shade & Heat; Amenities & Cleanliness,Add shade structures & water refill points at lookouts/trailheads; heat advisories in summer. | Increase cleaning frequency; ensure toilets & bins; maintain water availability.
+00Seven Jet Ski Adventures,5,5,0,0,0.0,1.2,0.0,,
+Adelaide River Cruises - Jumping Crocodile Experience,5,5,0,0,0.0,1.2,0.0,,
+Aspen Holidays Darwin FreeSpirit,5,5,0,0,0.0,1.2,0.0,,
+Banyan Tree caravan park resort Litchfield,5,5,0,0,0.0,1.2,0.0,,
+Berry Springs Nature Park,5,5,0,0,0.0,1.2,0.0,,
+Bicenntenial Park,5,5,0,0,0.0,1.16,0.0,,
+Boatshed,5,5,0,0,0.0,1.2,0.0,,
+Buley Rockhole (car park),5,5,0,0,0.0,1.2,0.0,,
+Cape Adieu Harbour Cruises,5,5,0,0,0.0,1.2,0.0,,
+Charles Darwin National Park,5,5,0,0,0.0,1.12,0.0,,
+Croc Spot Tours,5,5,0,0,0.0,1.2,0.0,,
+Crocodylus Park,5,5,0,0,0.0,1.2,0.0,,
+Cullen Bay Marina,5,5,0,0,0.0,1.12,0.0,,
+Cullen Bay Resorts,5,5,0,0,0.0,1.2,0.0,,
+Cutta Cutta Caves Nature Park,5,5,0,0,0.0,1.16,0.0,,
+Darwin Aviation Museum,5,5,0,0,0.0,1.2,0.0,,
+Darwin Harbour Fishing Charters,5,5,0,0,0.0,1.2,0.0,,
+Darwin Military Museum,5,5,0,0,0.0,1.2,0.0,,
+Darwin Waterfront Precinct,5,5,0,0,0.0,1.2,0.0,,
+Deckchair Cinema,5,5,0,0,0.0,1.2,0.0,,
+Dundee Beach Holiday Park,5,5,0,0,0.0,1.2,0.0,,
+Fannie Bay Gaol,5,5,0,0,0.0,1.12,0.0,,
+Florence Falls Waterhole,5,5,0,0,0.0,1.2,0.0,,
+Howard Springs Nature Park,5,5,0,0,0.0,1.16,0.0,,
+Kakadu National Park,5,5,0,0,0.0,1.16,0.0,,
+Lee Point Beach,5,5,0,0,0.0,1.08,0.0,,
+Litchfield National Park,5,5,0,0,0.0,1.2,0.0,,
+Litchfield Park Adventures,5,5,0,0,0.0,1.2,0.0,,
+Litchfield Tourist Park,5,5,0,0,0.0,1.2,0.0,,
+Marlow Lagoon Pet Park,5,5,0,0,0.0,1.2,0.0,,
+Mataranka Hot springs,5,5,0,0,0.0,1.16,0.0,,
+Mataranka Thermal Pool and Rainbow Springs,5,5,0,0,0.0,1.2,0.0,,
+Mindil Beach Sunset Market,5,5,0,0,0.0,1.2,0.0,,
+Museum and Art Gallery of the Northern Territory,5,5,0,0,0.0,1.2,0.0,,
+Nightcliff Beach,5,5,0,0,0.0,1.2,0.0,,
+Nightcliff Jetty,5,5,0,0,0.0,1.2,0.0,,
+Nightcliff Market,5,5,0,0,0.0,1.16,0.0,,
+Nitmiluk (Katherine) Gorge,5,5,0,0,0.0,1.2,0.0,,
+Nitmiluk Tours,5,5,0,0,0.0,1.2,0.0,,
+Parap Village Markets,5,5,0,0,0.0,1.2,0.0,,
+RFDS Darwin Tourist Facility,5,5,0,0,0.0,1.2,0.0,,
+Rapid Creek Markets,5,5,0,0,0.0,1.16,0.0,,
+Rock Art,5,5,0,0,0.0,1.2,0.0,,
+Spectacular Jumping Crocodile Cruise,5,5,0,0,0.0,1.2,0.0,,
+Stokes Hill Wharf,5,5,0,0,0.0,1.2,0.0,,
+Territory Wildlife Park,5,5,0,0,0.0,1.2,0.0,,
+The Croc Bus,5,5,0,0,0.0,1.2,0.0,,
+The Foreshore,5,5,0,0,0.0,1.2,0.0,,
+The Original Adelaide River Queen Jumping Crocodile Cruises,5,5,0,0,0.0,1.2,0.0,,
+Wangi Falls,5,5,0,0,0.0,1.2,0.0,,
+Woolworths Humpty Doo,5,5,0,0,0.0,1.12,0.0,,
+Yellow Water Cruises,5,5,0,0,0.0,1.2,0.0,,
+Nightcliff Foreshore Park,4,4,0,0,0.0,1.0,0.0,,
+Mindil Beach Darwin review,1,1,0,0,0.0,1.0,0.0,,
+Nightcliff Jetty sunset,1,1,0,0,0.0,1.0,0.0,,
